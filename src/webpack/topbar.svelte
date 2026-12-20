@@ -54,10 +54,9 @@
                         {/if}
                     {/each}
                 </div>
-            </div>
 
-            {#if openedPages}
-                <div class="child">
+                {#if openedPages}
+                    <div style="margin-top: 16px;"></div>
                     <div class="buttons" style="flex-direction: column; width: 100%;">
                         {#each pages as _page}
                             {#if page != _page.name.toLowerCase()}
@@ -65,8 +64,8 @@
                             {/if}
                         {/each}
                     </div>
-                </div>
-            {/if}
+                {/if}
+            </div>
         {/if}
     </div>
 </main>
@@ -84,6 +83,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            flex-direction: column;
             margin-top: 10px;
 
             padding: 0.85rem 1rem;
@@ -91,7 +91,7 @@
             backdrop-filter: blur(10px);
             border-radius: 20px;
 
-            @media screen and (max-width: 768px) { border-top: 2px solid var(--border); }
+            @media screen and (max-width: 768px) { border-top: 2px solid var(--border); margin-left: 8px; margin-right: 8px; }
         }
 
         .buttons {
