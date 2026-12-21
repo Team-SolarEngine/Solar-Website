@@ -6,6 +6,6 @@
     <Navbar curPage="/" />
 
     <section>
-        <span class="h1">asgjoashfioasfjip</span>
+        
     </section>
 </main>

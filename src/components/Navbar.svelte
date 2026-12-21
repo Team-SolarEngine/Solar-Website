@@ -18,7 +18,7 @@
 
     <div style="display: flex; flex-direction: column; gap:0.4rem;">
         {#each pages as page}
-            <a href="{page.route}" class:active={curPage == page.route} style="justify-content: left; width: 12rem;">
+            <a href="{page.route}" class={{active: curPage == page.route}} style="justify-content: left; width: 12rem;">
                 <i>{page.icon}</i>
                 <span>{page.name}</span>
             </a>
