@@ -1,16 +1,24 @@
 <script>
-	import favicon from '#lib/assets/favicon.svg';
+    import { onMount } from 'svelte';
+	import Navbar from "../components/Navbar.svelte"
 	import "beercss";
 	import "material-dynamic-colors"
 
 	let { children } = $props();
+	let page = "";
+
+	onMount(() => {
+		page = window.location.pathname;
+	})
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
 </svelte:head>
 
-{@render children()}
+<main>
+	<Navbar curPage={page} />
+	{@render children()}
+</main>
 
 <style>
 

@@ -4,7 +4,7 @@
     } = $props()
 
     const pages = [
-        { name: "Home", icon: "home", route: "/" },
+        { name: "Home", icon: "home", route: "" },
         { name: "Projects", icon: "folder", route: "/project" },
         { name: "About", icon: "info", route: "/about" },
     ]
