@@ -1,5 +1,11 @@
 <script>
+    import Navbar from "../components/Navbar.svelte";
 </script>
 
-<main>
+<main style="display: flex; flex-direction: row; gap: 1rem;">
+    <Navbar curPage="/" />
+
+    <section>
+        <span class="h1">asgjoashfioasfjip</span>
+    </section>
 </main>

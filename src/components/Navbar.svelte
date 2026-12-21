@@ -4,21 +4,21 @@
     } = $props()
 
     const pages = [
-        { name: "Home", icon: "home", route: "" },
-        { name: "Projects", icon: "folder", route: "/project" },
+        { name: "Home", icon: "home", route: "/" },
+        { name: "Projects", icon: "folder", route: "/projects" },
         { name: "About", icon: "info", route: "/about" },
     ]
 </script>
 
-<nav class="scroll max left" style="background-color: var(--surface-container);">
+<nav class="max left" style="background-color: var(--surface-container);">
     <div style="text-align: left; margin-bottom: 16px;">
-        <span class="h3">Solar FNF Team</span>
+        <span class="h1">Solar FNF Team</span>
         <span>Yet another team. Or is it?</span>
     </div>
 
     <div style="display: flex; flex-direction: column; gap:0.4rem;">
         {#each pages as page}
-            <a href={page.route} class:active={curPage == page.route} style="justify-content: left; width: 12rem;">
+            <a href="{page.route}" class:active={curPage == page.route} style="justify-content: left; width: 12rem;">
                 <i>{page.icon}</i>
                 <span>{page.name}</span>
             </a>

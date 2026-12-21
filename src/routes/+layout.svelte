@@ -1,48 +1,38 @@
 <script>
-    import { onMount } from 'svelte';
-	import Navbar from "../components/Navbar.svelte"
 	import "beercss";
 	import "material-dynamic-colors"
 
 	let { children } = $props();
-	let page = "";
-
-	onMount(() => {
-		page = window.location.pathname;
-	})
 </script>
 
 <svelte:head>
 </svelte:head>
 
-<main>
-	<Navbar curPage={page} />
-	{@render children()}
-</main>
+{@render children()}
 
 <style>
 
-html, body {
-	margin: 0;
-	padding: 0;
+:global(html), :global(body), :global(main) {
+	margin: 0 !important;
+	padding: 0 !important;
 }
 
-* {
+:global(*) {
 	box-sizing: content-box;
 }
 
 /* AVOID USING HEADING ELEMENTS PLEASE THEY'RE WAY TO OFF */
-.h1 {
+:global(.h1) {
 	font-size: 2.5rem;
-} .h2 {
+} :global(.h2) {
 	font-size: 2rem;
-} .h3 {
+} :global(.h3) {
+	font-size: 1.75rem;
+} :global(.h4) {
 	font-size: 1.5rem;
-} .h4 {
-	font-size: 1.5rem;
-} .h5 {
+} :global(.h5) {
 	font-size: 1.25rem;
-} .h6 {
+} :global(.h6) {
 	font-size: 1rem;
 }
 
