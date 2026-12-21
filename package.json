@@ -14,7 +14,6 @@
 		"prepare": "svelte-kit sync || echo ''"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^8.0.1",
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"svelte": "^5.57.3",
@@ -33,6 +32,7 @@
 		}
 	},
 	"dependencies": {
+		"@sveltejs/adapter-netlify": "^7.1.1",
 		"beercss": "^5.0.3",
 		"marked": "^18.4.2",
 		"material-dynamic-colors": "^1.2.0"
