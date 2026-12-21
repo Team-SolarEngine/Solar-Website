@@ -2,7 +2,7 @@
     import Navbar from "../components/Navbar.svelte";
 </script>
 
-<main style="display: flex; flex-direction: row; gap: 1rem;">
+<main style="display: flex; gap: 1rem; text-align: center;">
     <Navbar curPage="/" />
 
     <section style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; width: 100vw; padding-right: 18px;">
@@ -16,11 +16,22 @@
         <span>we like material design 3 expressive</span>
         <span>we made an fnf engine, desktop and mobile launchers</span>
 
-        <hr class="medium" />
-
         <article style="display: flex; flex-direction: column; text-align: center;">
             <span>made with <i>favorite</i></span>
             <span>made by passionate people</span>
         </article>
     </section>
 </main>
+
+<style>
+    main {
+        flex-direction: row;
+        @media screen and (max-width: 768px) {
+            flex-direction: column;
+        }
+
+        section {
+            transform: translateY(-6rem);
+        }
+    }
+</style>

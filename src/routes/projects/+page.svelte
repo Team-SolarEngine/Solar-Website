@@ -38,11 +38,11 @@
     })
 </script>
 
-<main style="display: flex; flex-direction: row;">
+<main style="display: flex;">
     <Navbar curPage="/projects" />
 
     <div style="display: flex; flex-direction: column; padding: 8px; width: 100%;">
-        <article style="display: flex; flex-direction: row; overflow-y: scroll; gap: 1rem; justify-content: center;">
+        <article style="display: flex; flex-direction: row; overflow-y: scroll; gap: 1rem;">
             {#each projects as project}
                 <article onclick={() => changeProject(project.repo_name)} class="cursor" style="margin-block-start: 0;">
                     <span class="h2">{project.name}</span>
@@ -94,6 +94,13 @@
         :global(a) {
             text-decoration: underline;
             color: mediumpurple;
+        }
+    }
+
+    main {
+        flex-direction: row;
+        @media screen and (max-width: 768px) {
+            flex-direction: column;
         }
     }
 </style>

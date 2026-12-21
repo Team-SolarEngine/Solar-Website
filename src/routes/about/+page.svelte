@@ -1,8 +1,9 @@
 <script>
+    import { onMount } from "svelte";
     import Navbar from "../../components/Navbar.svelte";
 </script>
 
-<main style="display: flex; flex-direction: row; gap: 1rem;">
+<main style="display: flex; gap: 1rem;">
     <Navbar curPage="/about" />
 
     <article style="height: auto; width: 60vw; margin: 1rem auto auto;">
@@ -18,3 +19,12 @@
         <img src="https://http.cat/302" style="width: 100%; margin-top: 100rem;" alt="cat"/>
     </article>
 </main>
+
+<style>
+    main {
+        flex-direction: row;
+        @media screen and (max-width: 768px) {
+            flex-direction: column;
+        }
+    }
+</style>
