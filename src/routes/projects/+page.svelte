@@ -72,8 +72,9 @@
                 </div>
             {:else}
                 <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; opacity: 0.5; height: 100vh;">
-                    <span class="h2">Loading...</span>
-                    <div class="shape loading-indicator small"></div>
+                    <!-- <span class="h2">Loading...</span>
+                    <div class="shape loading-indicator small"></div> -->
+                    <img src="https://http.cat/102" alt="loading..." />
                 </div>
             {/if}
         </article>

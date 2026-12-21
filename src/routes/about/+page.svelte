@@ -14,5 +14,7 @@
             <li>Solar Lanucher</li>
             <li>Solar LanDroid</li>
         </ul>
+
+        <img src="https://http.cat/302" style="width: 100%; margin-top: 100rem;" alt="cat"/>
     </article>
 </main>
