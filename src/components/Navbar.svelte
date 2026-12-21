@@ -10,7 +10,7 @@
     ]
 </script>
 
-<nav class="max left" style="background-color: var(--surface-container);">
+<nav class="max left" style="background-color: var(--surface-container); min-width: 20rem;">
     <div style="text-align: left; margin-bottom: 16px;">
         <span class="h1">Solar FNF Team</span>
         <span>Yet another team. Or is it?</span>
@@ -27,7 +27,7 @@
 
     <div class="max"></div>
 
-    <div style="opacity: 0.5; display: flex; flex-direction: column; text-align: left;">
+    <div style="opacity: 0.5; display: flex; flex-direction: column; text-align: left; margin-bottom: 16px;">
         <span>Solar FNF Team</span>
         <span>Not affiliated with Funkin' Crew</span>
     </div>

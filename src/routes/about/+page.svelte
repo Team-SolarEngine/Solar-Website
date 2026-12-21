@@ -6,6 +6,6 @@
     <Navbar curPage="/about" />
 
     <section>
-        <span class="h1">asgjoashfioasfjip</span>
+        <span class="h1">Some random bullshit</span>
     </section>
 </main>

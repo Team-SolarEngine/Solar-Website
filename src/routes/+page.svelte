@@ -6,6 +6,6 @@
     <Navbar curPage="/" />
 
     <section>
-        
+        <p>nothing to see here asshole, go to the other fucking pages and don't be lazy</p>
     </section>
 </main>

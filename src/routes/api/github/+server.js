@@ -7,6 +7,6 @@ export async function GET({ url }) {
     if (repo !== "") {
         return await repoAPI(repo);
     }
-    
+
     throw error(400, 'No repo was passed.');
 }

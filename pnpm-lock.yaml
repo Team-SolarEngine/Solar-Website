@@ -188,6 +188,9 @@ importers:
       beercss:
         specifier: ^5.0.3
         version: 5.0.3
+      marked:
+        specifier: ^18.4.2
+        version: 18.4.2
       material-dynamic-colors:
         specifier: ^1.2.0
         version: 1.2.0
@@ -519,6 +522,11 @@ packages:
 
   magic-string@1.5.1:
     resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
+
+  marked@18.4.2:
+    resolution: {integrity: sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==}
+    engines: {node: '>= 20'}
+    hasBin: true
 
   material-dynamic-colors@1.2.0:
     resolution: {integrity: sha512-mqPZqpuEGIzZ7/tMVjEnTrpwa6IbHDo46+2pM20boLnZNDkvbsz3S6t1cKHRSwRsK8dUEBElS39RmXwBPfgRwg==}
@@ -969,6 +977,8 @@ snapshots:
   magic-string@1.5.1:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
+
+  marked@18.4.2: {}
 
   material-dynamic-colors@1.2.0:
     dependencies:
