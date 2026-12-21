@@ -90,11 +90,6 @@
         :global(img) {
             display: none;
         }
-
-        :global(a) {
-            text-decoration: underline;
-            color: mediumpurple;
-        }
     }
 
     main {

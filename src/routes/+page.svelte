@@ -20,6 +20,11 @@
             <span>made with <i>favorite</i></span>
             <span>made by passionate people</span>
         </article>
+
+        <article style="display: flex; flex-direction: row; text-align: center; gap: 0.8rem;">
+            <a class="linkRef" href="https://github.com/Team-SolarEngine">Github</a>
+            <a class="linkRef" href="https://discord.gg/RaHmP5fgyA">Discord</a>
+        </article>
     </section>
 </main>
 
@@ -31,7 +36,9 @@
         }
 
         section {
-            transform: translateY(-6rem);
+            @media screen and (max-width: 768px) {
+                transform: translateY(-6rem);
+            }
         }
     }
 </style>

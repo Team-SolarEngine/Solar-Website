@@ -36,4 +36,9 @@
 	font-size: 1rem;
 }
 
+:global(.linkRef) {
+    text-decoration: underline;
+    color: mediumpurple;
+}
+
 </style>
