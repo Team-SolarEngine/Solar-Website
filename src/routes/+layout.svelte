@@ -6,6 +6,9 @@
 </script>
 
 <svelte:head>
+    <!-- yet another fnf team -->
+    <title>Solar Engine - YAFT</title>
+    <link rel="icon" href="/favicon.ico"/>
 </svelte:head>
 
 {@render children()}
